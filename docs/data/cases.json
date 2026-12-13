@@ -16,7 +16,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-12-04",
-    "score": 43.33
+    "score": 43.31
   },
   {
     "id": "c42b48a7330d",
@@ -31,7 +31,7 @@
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
     "last_seen": "2026-12-04",
-    "score": 43.25,
+    "score": 43.22,
     "tags": [
       "reconstruction",
       "official"
@@ -171,13 +171,13 @@
     "tags": [
       "community"
     ],
-    "stars": 5490,
+    "stars": 5505,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-17",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-12",
-    "score": 29.28
+    "last_seen": "2026-12-13",
+    "score": 29.26
   },
   {
     "id": "b680eaaf62b1",
@@ -190,12 +190,12 @@
       "reconstruction",
       "community"
     ],
-    "stars": 1244,
+    "stars": 1253,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-13",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "score": 24.71
   },
   {
@@ -208,13 +208,13 @@
     "tags": [
       "community"
     ],
-    "stars": 495,
+    "stars": 496,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-11-02",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-12",
-    "score": 22.51
+    "last_seen": "2026-12-13",
+    "score": 22.49
   },
   {
     "id": "b5c104566cc1",
@@ -226,12 +226,12 @@
     "tags": [
       "community"
     ],
-    "stars": 293,
+    "stars": 296,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "score": 20.36
   },
   {
@@ -251,8 +251,8 @@
     "comments": 0,
     "published_at": "2026-10-23",
     "first_seen": "2026-10-23",
-    "last_seen": "2026-12-12",
-    "score": 18.86
+    "last_seen": "2026-12-13",
+    "score": 18.83
   },
   {
     "id": "9b0798b54872",
@@ -265,13 +265,13 @@
       "reconstruction",
       "community"
     ],
-    "stars": 151,
+    "stars": 152,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-12",
-    "score": 18.46
+    "last_seen": "2026-12-13",
+    "score": 18.45
   },
   {
     "id": "62c788a90467",
@@ -283,13 +283,13 @@
     "tags": [
       "community"
     ],
-    "stars": 103,
+    "stars": 105,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-26",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-12",
-    "score": 17.63
+    "last_seen": "2026-12-13",
+    "score": 17.66
   },
   {
     "id": "0fd4404f4661",
@@ -298,12 +298,12 @@
     "source": "github",
     "category": "GitHub",
     "description": "REA (Reverse Engineer Anything) explicado em PT/EN/ES: engenharia reversa com agentes de IA + Ghidra — links, casos, avaliação e cuidados",
-    "stars": 114,
+    "stars": 115,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-13",
     "score": 17.48,
     "tags": [
       "decompilation",
@@ -322,8 +322,8 @@
     "comments": 0,
     "published_at": "2026-10-11",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 17.3,
+    "last_seen": "2026-12-13",
+    "score": 17.27,
     "tags": [
       "community"
     ]
@@ -340,8 +340,8 @@
     "comments": 0,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 17.15,
+    "last_seen": "2026-12-13",
+    "score": 17.12,
     "tags": [
       "android",
       "electron",
@@ -366,8 +366,8 @@
     "comments": 39,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-12",
-    "score": 16.24
+    "last_seen": "2026-12-13",
+    "score": 16.22
   },
   {
     "id": "809d905dd0df",
@@ -384,8 +384,8 @@
     "comments": 0,
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-12-12",
-    "score": 15.41
+    "last_seen": "2026-12-13",
+    "score": 15.38
   },
   {
     "id": "6fe32a3eec9b",
@@ -406,7 +406,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-18",
-    "score": 15.33
+    "score": 15.3
   },
   {
     "id": "48e797d2e851",
@@ -424,8 +424,8 @@
     "comments": 0,
     "published_at": "2026-10-09",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-12",
-    "score": 15.08
+    "last_seen": "2026-12-13",
+    "score": 15.05
   },
   {
     "id": "5113e0d677ad",
@@ -440,7 +440,7 @@
     "published_at": "2026-10-11",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-12",
-    "score": 15.01,
+    "score": 14.99,
     "tags": [
       "native",
       "windows",
@@ -463,8 +463,8 @@
     "comments": 0,
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-12",
-    "score": 14.74
+    "last_seen": "2026-12-13",
+    "score": 14.71
   },
   {
     "id": "76fd9061d28f",
@@ -479,13 +479,13 @@
       "binary-analysis",
       "community"
     ],
-    "stars": 43,
+    "stars": 44,
     "hn_points": 0,
     "comments": 0,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-12",
-    "score": 14.66
+    "last_seen": "2026-12-13",
+    "score": 14.7
   },
   {
     "id": "2a7034b862ae",
@@ -503,8 +503,8 @@
     "comments": 0,
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-12",
-    "score": 14.48
+    "last_seen": "2026-12-13",
+    "score": 14.46
   },
   {
     "id": "bde60fbc6ea2",
@@ -525,7 +525,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-15",
-    "score": 14.25
+    "score": 14.22
   },
   {
     "id": "bebc745cb248",
@@ -544,7 +544,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-27",
-    "score": 13.95
+    "score": 13.92
   },
   {
     "id": "5d99d79d79e9",
@@ -562,8 +562,8 @@
     "comments": 0,
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-12-12",
-    "score": 13.91
+    "last_seen": "2026-12-13",
+    "score": 13.88
   },
   {
     "id": "e64706f310c3",
@@ -588,7 +588,7 @@
     "published_at": "2026-11-26",
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-09",
-    "score": 12.87
+    "score": 12.85
   },
   {
     "id": "90882be382d6",
@@ -609,7 +609,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-17",
     "last_seen": "2026-11-29",
-    "score": 12.85
+    "score": 12.82
   },
   {
     "id": "2d66e1c249ce",
@@ -626,8 +626,8 @@
     "comments": 8,
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-12-12",
-    "score": 12.08
+    "last_seen": "2026-12-13",
+    "score": 12.05
   },
   {
     "id": "d7d043264fba",
@@ -646,8 +646,8 @@
     "comments": 0,
     "published_at": "2026-11-01",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-12",
-    "score": 11.99
+    "last_seen": "2026-12-13",
+    "score": 11.96
   },
   {
     "id": "40e6edaea77a",
@@ -664,8 +664,8 @@
     "comments": 6,
     "published_at": "2026-11-10",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-12",
-    "score": 10.85
+    "last_seen": "2026-12-13",
+    "score": 10.83
   },
   {
     "id": "59568b0a95b2",
@@ -683,7 +683,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-19",
     "last_seen": "2026-12-10",
-    "score": 10.58
+    "score": 10.55
   },
   {
     "id": "f62f92151ddf",
@@ -701,7 +701,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-19",
     "last_seen": "2026-12-08",
-    "score": 10.41
+    "score": 10.38
   },
   {
     "id": "e49c4e0ebba8",
@@ -721,7 +721,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-11-29",
-    "score": 10.06
+    "score": 10.04
   },
   {
     "id": "0fe6cc543e42",
@@ -743,7 +743,7 @@
     "published_at": "2026-11-24",
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-10",
-    "score": 9.88
+    "score": 9.85
   },
   {
     "id": "c8ba779a6772",
@@ -762,7 +762,7 @@
     "published_at": "2026-11-15",
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-05",
-    "score": 9.63
+    "score": 9.6
   },
   {
     "id": "20e3df976d8a",
@@ -777,7 +777,7 @@
     "published_at": "2026-10-11",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-27",
-    "score": 9.52,
+    "score": 9.49,
     "tags": [
       "windows",
       "decompilation",
@@ -804,7 +804,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 9.34
+    "score": 9.31
   },
   {
     "id": "e22de4c0881d",
@@ -823,7 +823,7 @@
     "published_at": "2026-11-24",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-25",
-    "score": 9.33
+    "score": 9.3
   },
   {
     "id": "6fe8a4137e42",
@@ -845,7 +845,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-20",
-    "score": 9.31
+    "score": 9.28
   },
   {
     "id": "c37219e64fab",
@@ -864,7 +864,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-11-17",
-    "score": 9.31
+    "score": 9.28
   },
   {
     "id": "c882d312a2cb",
@@ -883,7 +883,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-11-17",
-    "score": 9.17
+    "score": 9.14
   },
   {
     "id": "71aea0e48ae8",
@@ -900,8 +900,8 @@
     "comments": 0,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-12-12",
-    "score": 9.14
+    "last_seen": "2026-12-13",
+    "score": 9.12
   },
   {
     "id": "fc43bdd6d930",
@@ -920,7 +920,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-22",
     "last_seen": "2026-11-15",
-    "score": 8.93
+    "score": 8.9
   },
   {
     "id": "3a052cdb0f19",
@@ -943,7 +943,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-25",
-    "score": 8.16
+    "score": 8.13
   },
   {
     "id": "5369ddcbe2c9",
@@ -958,7 +958,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
     "last_seen": "2026-11-08",
-    "score": 8.13,
+    "score": 8.11,
     "tags": [
       "reconstruction",
       "decompilation",
@@ -980,8 +980,8 @@
     "comments": 0,
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
-    "last_seen": "2026-12-12",
-    "score": 7.91
+    "last_seen": "2026-12-13",
+    "score": 7.88
   },
   {
     "id": "56d6376775e1",
@@ -999,7 +999,7 @@
     "published_at": "2026-11-26",
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-28",
-    "score": 7.85
+    "score": 7.82
   },
   {
     "id": "c4e1b59b0810",
@@ -1019,7 +1019,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-20",
-    "score": 7.63
+    "score": 7.6
   },
   {
     "id": "d1d00f9de980",
@@ -1037,7 +1037,7 @@
     "published_at": "2026-11-11",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-14",
-    "score": 7.43
+    "score": 7.41
   },
   {
     "id": "9fde21fde03c",
@@ -1054,8 +1054,8 @@
     "comments": 0,
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
-    "last_seen": "2026-12-12",
-    "score": 7.39
+    "last_seen": "2026-12-13",
+    "score": 7.36
   },
   {
     "id": "d4e055900f66",
@@ -1072,8 +1072,8 @@
     "comments": 0,
     "published_at": "2026-11-04",
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-12",
-    "score": 7.16
+    "last_seen": "2026-12-13",
+    "score": 7.14
   },
   {
     "id": "520786f904d2",
@@ -1093,7 +1093,7 @@
     "published_at": "2026-10-31",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-02",
-    "score": 7.13
+    "score": 7.1
   },
   {
     "id": "aaa7203e816f",
@@ -1112,7 +1112,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
     "last_seen": "2026-11-03",
-    "score": 7.05
+    "score": 7.02
   },
   {
     "id": "90d7e2a44b7a",
@@ -1129,8 +1129,8 @@
     "comments": 0,
     "published_at": "2026-10-27",
     "first_seen": "2026-10-27",
-    "last_seen": "2026-12-01",
-    "score": 7.02
+    "last_seen": "2026-12-13",
+    "score": 6.99
   },
   {
     "id": "f2de1104aee8",
@@ -1148,7 +1148,7 @@
     "published_at": "2026-12-09",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-11",
-    "score": 7.0
+    "score": 6.97
   },
   {
     "id": "586613e68859",
@@ -1166,7 +1166,7 @@
     "published_at": "2026-12-07",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-07",
-    "score": 6.94
+    "score": 6.91
   },
   {
     "id": "ed7464a55721",
@@ -1184,7 +1184,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-27",
-    "score": 6.88
+    "score": 6.85
   },
   {
     "id": "01f65ff18601",
@@ -1204,7 +1204,7 @@
     "published_at": "2026-11-30",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-04",
-    "score": 6.75
+    "score": 6.72
   },
   {
     "id": "b75bbf9d7c42",
@@ -1222,8 +1222,8 @@
     "comments": 0,
     "published_at": "2026-10-17",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-12-12",
-    "score": 6.74
+    "last_seen": "2026-12-13",
+    "score": 6.71
   },
   {
     "id": "c5179addaca6",
@@ -1244,7 +1244,7 @@
     "published_at": "2026-11-29",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-30",
-    "score": 6.72
+    "score": 6.69
   },
   {
     "id": "2a3375ebbb5e",
@@ -1263,7 +1263,7 @@
     "published_at": "2026-11-27",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "score": 6.66
+    "score": 6.63
   },
   {
     "id": "ffd0582e03f6",
@@ -1281,8 +1281,8 @@
     "comments": 0,
     "published_at": "2026-11-27",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-12",
-    "score": 6.66
+    "last_seen": "2026-12-13",
+    "score": 6.63
   },
   {
     "id": "4d6b3ae6d53a",
@@ -1300,7 +1300,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-14",
-    "score": 6.63
+    "score": 6.6
   },
   {
     "id": "5f2637e1fbb3",
@@ -1315,7 +1315,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-13",
-    "score": 6.6,
+    "score": 6.57,
     "tags": [
       "web",
       "reconstruction",
@@ -1335,8 +1335,8 @@
     "comments": 2,
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 6.55,
+    "last_seen": "2026-12-13",
+    "score": 6.52,
     "tags": [
       "discussion"
     ]
@@ -1358,7 +1358,7 @@
     "published_at": "2026-10-10",
     "first_seen": "2026-10-25",
     "last_seen": "2026-11-13",
-    "score": 6.55
+    "score": 6.52
   },
   {
     "id": "42c8e3f66f06",
@@ -1376,7 +1376,7 @@
     "published_at": "2026-11-21",
     "first_seen": "2026-11-21",
     "last_seen": "2026-12-04",
-    "score": 6.5
+    "score": 6.47
   },
   {
     "id": "cec622658004",
@@ -1397,7 +1397,7 @@
     "published_at": "2026-11-21",
     "first_seen": "2026-11-22",
     "last_seen": "2026-11-22",
-    "score": 6.5
+    "score": 6.47
   },
   {
     "id": "eabb04fd553f",
@@ -1411,8 +1411,8 @@
     "comments": 0,
     "published_at": "2026-10-08",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 6.41,
+    "last_seen": "2026-12-13",
+    "score": 6.39,
     "tags": [
       "discussion"
     ]
@@ -1432,8 +1432,8 @@
     "comments": 0,
     "published_at": "2026-11-12",
     "first_seen": "2026-11-13",
-    "last_seen": "2026-12-12",
-    "score": 6.36
+    "last_seen": "2026-12-13",
+    "score": 6.34
   },
   {
     "id": "369473fbbde2",
@@ -1453,7 +1453,7 @@
     "published_at": "2026-11-15",
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-16",
-    "score": 6.33
+    "score": 6.3
   },
   {
     "id": "07d9d5f54604",
@@ -1471,7 +1471,7 @@
     "published_at": "2026-11-12",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-13",
-    "score": 6.25
+    "score": 6.22
   },
   {
     "id": "171a1944cd00",
@@ -1489,7 +1489,7 @@
     "published_at": "2026-11-11",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-12",
-    "score": 6.22
+    "score": 6.19
   },
   {
     "id": "7fd19af8c4c3",
@@ -1507,8 +1507,8 @@
     "comments": 0,
     "published_at": "2026-11-11",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-12-12",
-    "score": 6.22
+    "last_seen": "2026-12-13",
+    "score": 6.19
   },
   {
     "id": "2d678e9a2a84",
@@ -1530,7 +1530,7 @@
     "published_at": "2026-11-09",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-10",
-    "score": 6.16
+    "score": 6.13
   },
   {
     "id": "638c7f274861",
@@ -1544,8 +1544,8 @@
     "comments": 1,
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 6.14,
+    "last_seen": "2026-12-13",
+    "score": 6.11,
     "tags": [
       "discussion"
     ]
@@ -1569,7 +1569,7 @@
     "published_at": "2026-11-05",
     "first_seen": "2026-11-06",
     "last_seen": "2026-11-06",
-    "score": 6.05
+    "score": 6.02
   },
   {
     "id": "64b4d18fc9f5",
@@ -1587,7 +1587,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-13",
-    "score": 5.97
+    "score": 5.94
   },
   {
     "id": "0063f7388f17",
@@ -1607,7 +1607,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-03",
-    "score": 5.97
+    "score": 5.94
   },
   {
     "id": "2303da6bdaa9",
@@ -1627,7 +1627,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-22",
-    "score": 5.97
+    "score": 5.94
   },
   {
     "id": "9cac375832a6",
@@ -1647,7 +1647,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-27",
     "last_seen": "2026-11-27",
-    "score": 5.97
+    "score": 5.94
   },
   {
     "id": "9346196b5b6f",
@@ -1664,8 +1664,8 @@
     "comments": 0,
     "published_at": "2026-10-31",
     "first_seen": "2026-11-02",
-    "last_seen": "2026-12-12",
-    "score": 5.91
+    "last_seen": "2026-12-13",
+    "score": 5.88
   },
   {
     "id": "c215f73362be",
@@ -1685,7 +1685,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-30",
-    "score": 5.86
+    "score": 5.83
   },
   {
     "id": "2d4933122323",
@@ -1702,8 +1702,8 @@
     "comments": 1,
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-12-12",
-    "score": 5.86
+    "last_seen": "2026-12-13",
+    "score": 5.83
   },
   {
     "id": "39fe1fcfad59",
@@ -1722,7 +1722,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 5.8
+    "score": 5.77
   },
   {
     "id": "4c21043a2c35",
@@ -1736,8 +1736,8 @@
     "comments": 11,
     "published_at": "2026-10-11",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 5.76,
+    "last_seen": "2026-12-13",
+    "score": 5.73,
     "tags": [
       "reconstruction",
       "discussion"
@@ -1761,7 +1761,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-26",
-    "score": 5.72
+    "score": 5.69
   },
   {
     "id": "474313631aa3",
@@ -1779,7 +1779,7 @@
     "published_at": "2026-10-23",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24",
-    "score": 5.69
+    "score": 5.66
   },
   {
     "id": "ec00cd3241e5",
@@ -1798,7 +1798,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-23",
     "last_seen": "2026-12-08",
-    "score": 5.66
+    "score": 5.63
   },
   {
     "id": "f3b5a689bc3a",
@@ -1817,7 +1817,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-23",
-    "score": 5.66
+    "score": 5.63
   },
   {
     "id": "e0471361a4df",
@@ -1835,7 +1835,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-07",
-    "score": 5.63
+    "score": 5.61
   },
   {
     "id": "fa7d22a3b80f",
@@ -1856,7 +1856,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-22",
-    "score": 5.61
+    "score": 5.58
   },
   {
     "id": "76cdd0963004",
@@ -1877,7 +1877,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26",
-    "score": 5.61
+    "score": 5.58
   },
   {
     "id": "635d33547d44",
@@ -1895,7 +1895,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-26",
-    "score": 5.55
+    "score": 5.52
   },
   {
     "id": "d89c1fe0dd20",
@@ -1913,7 +1913,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 5.5
+    "score": 5.47
   },
   {
     "id": "8c8e9487746e",
@@ -1933,7 +1933,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
-    "score": 5.47
+    "score": 5.44
   },
   {
     "id": "528ad1ddbc20",
@@ -1953,7 +1953,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-17",
-    "score": 5.47
+    "score": 5.44
   },
   {
     "id": "f82a5f1790a7",
@@ -1967,8 +1967,8 @@
     "comments": 8,
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 5.45,
+    "last_seen": "2026-12-13",
+    "score": 5.42,
     "tags": [
       "android",
       "linux",
@@ -1994,7 +1994,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-17",
-    "score": 5.44
+    "score": 5.41
   },
   {
     "id": "0b99c3ce4b73",
@@ -2012,7 +2012,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
-    "score": 5.41
+    "score": 5.38
   },
   {
     "id": "1937c174d70b",
@@ -2030,7 +2030,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-15",
-    "score": 5.41
+    "score": 5.38
   },
   {
     "id": "151bb9d2b147",
@@ -2048,7 +2048,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-15",
-    "score": 5.41
+    "score": 5.38
   },
   {
     "id": "c76c439ed7b2",
@@ -2066,7 +2066,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-29",
-    "score": 5.38
+    "score": 5.36
   },
   {
     "id": "cca0035829fa",
@@ -2088,7 +2088,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 5.38
+    "score": 5.36
   },
   {
     "id": "ea47b34a8802",
@@ -2103,7 +2103,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-13",
-    "score": 5.38,
+    "score": 5.36,
     "tags": [
       "community"
     ]
@@ -2125,7 +2125,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-11-02",
-    "score": 5.38
+    "score": 5.36
   },
   {
     "id": "87ce73d9b498",
@@ -2143,7 +2143,7 @@
     "published_at": "2026-10-11",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-02",
-    "score": 5.36
+    "score": 5.33
   },
   {
     "id": "0a452529f027",
@@ -2161,7 +2161,7 @@
     "published_at": "2026-10-10",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
-    "score": 5.33
+    "score": 5.3
   },
   {
     "id": "482475583ce8",
@@ -2176,7 +2176,7 @@
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
     "last_seen": "2026-11-14",
-    "score": 5.33,
+    "score": 5.3,
     "tags": [
       "community"
     ]
@@ -2196,8 +2196,8 @@
     "comments": 5,
     "published_at": "2026-10-20",
     "first_seen": "2026-10-20",
-    "last_seen": "2026-12-12",
-    "score": 5.32
+    "last_seen": "2026-12-13",
+    "score": 5.29
   },
   {
     "id": "256ce9dca2ab",
@@ -2214,8 +2214,8 @@
     "comments": 6,
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
-    "last_seen": "2026-12-12",
-    "score": 5.31
+    "last_seen": "2026-12-13",
+    "score": 5.28
   },
   {
     "id": "11f326d93484",
@@ -2233,7 +2233,85 @@
     "published_at": "2026-10-09",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 5.3
+    "score": 5.27
+  },
+  {
+    "id": "ef117a938701",
+    "url": "https://github.com/kanishkabuilds17/rea",
+    "title": "kanishkabuilds17/rea",
+    "source": "github",
+    "category": "GitHub",
+    "description": "Reverse engineer anything, Reimagine everything — Deftly Solutions edition by Kanishka Rana",
+    "tags": [
+      "community"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 0,
+    "published_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "score": 5.0
+  },
+  {
+    "id": "d75ce2314bd9",
+    "url": "https://github.com/yuzhang-ai/rea-video-max",
+    "title": "yuzhang-ai/rea-video-max",
+    "source": "github",
+    "category": "GitHub",
+    "description": "Enhanced video & account reverse-engineering workbench built on rea-video, with persistent Douyin/Bilibili login, native-FPS evidence packs, and Agent-ready outputs.",
+    "tags": [
+      "native",
+      "community"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 0,
+    "published_at": "2026-12-13",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "score": 5.0
+  },
+  {
+    "id": "0563d5ff5c62",
+    "url": "https://github.com/aitorcastel/ai_experiment_reversing_calculator",
+    "title": "aitorcastel/ai_experiment_reversing_calculator",
+    "source": "github",
+    "category": "GitHub",
+    "description": "AI-driven decompilation experiment: rebuilding GNOME Calculator from its Ubuntu binary with REA (Reverse Engineer Anything), then checking the result against the official upstream source.",
+    "tags": [
+      "linux",
+      "reconstruction",
+      "decompilation",
+      "binary-analysis",
+      "community"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 0,
+    "published_at": "2026-12-12",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "score": 4.97
+  },
+  {
+    "id": "48f6ee8e5548",
+    "url": "https://github.com/beranradek/pacman",
+    "title": "beranradek/pacman",
+    "source": "github",
+    "category": "GitHub",
+    "description": "My old original Pacman game (semestral work from 2003, Delphi) renewed as a TypeScript browser game with level editor (using \"REA: Reverse Engineer Anything\" and Opus 5.5) - play online",
+    "tags": [
+      "web",
+      "community"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 0,
+    "published_at": "2026-12-12",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "score": 4.97
   },
   {
     "id": "a1d3f27926f5",
@@ -2252,7 +2330,26 @@
     "published_at": "2026-12-12",
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-12",
-    "score": 5.0
+    "score": 4.97
+  },
+  {
+    "id": "abfa7b51af2f",
+    "url": "https://github.com/amsv-dev/rea",
+    "title": "amsv-dev/rea",
+    "source": "github",
+    "category": "GitHub",
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+    "tags": [
+      "native",
+      "community"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 0,
+    "published_at": "2026-12-11",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "score": 4.94
   },
   {
     "id": "481756303449",
@@ -2271,7 +2368,7 @@
     "published_at": "2026-12-10",
     "first_seen": "2026-12-11",
     "last_seen": "2026-12-12",
-    "score": 4.94
+    "score": 4.92
   },
   {
     "id": "0c4da5871fdd",
@@ -2288,8 +2385,8 @@
     "comments": 0,
     "published_at": "2026-12-10",
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "score": 4.94
+    "last_seen": "2026-12-13",
+    "score": 4.92
   },
   {
     "id": "d4912162d644",
@@ -2308,7 +2405,7 @@
     "published_at": "2026-12-09",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-10",
-    "score": 4.92
+    "score": 4.89
   },
   {
     "id": "c1f85dfed3d1",
@@ -2327,7 +2424,7 @@
     "published_at": "2026-12-09",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-10",
-    "score": 4.92
+    "score": 4.89
   },
   {
     "id": "444d5e37e349",
@@ -2345,7 +2442,7 @@
     "published_at": "2026-12-09",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-10",
-    "score": 4.92
+    "score": 4.89
   },
   {
     "id": "f9e5ee4d3d11",
@@ -2363,7 +2460,7 @@
     "published_at": "2026-12-08",
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-10",
-    "score": 4.89
+    "score": 4.86
   },
   {
     "id": "116c3caa819b",
@@ -2382,7 +2479,7 @@
     "published_at": "2026-12-07",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08",
-    "score": 4.86
+    "score": 4.83
   },
   {
     "id": "2b5a8cc5f87a",
@@ -2402,7 +2499,7 @@
     "published_at": "2026-12-07",
     "first_seen": "2026-12-07",
     "last_seen": "2026-12-08",
-    "score": 4.86
+    "score": 4.83
   },
   {
     "id": "a1e8a2d3b368",
@@ -2421,7 +2518,7 @@
     "published_at": "2026-12-07",
     "first_seen": "2026-12-08",
     "last_seen": "2026-12-08",
-    "score": 4.86
+    "score": 4.83
   },
   {
     "id": "a0ebf24cfda7",
@@ -2443,7 +2540,7 @@
     "published_at": "2026-12-06",
     "first_seen": "2026-12-06",
     "last_seen": "2026-12-07",
-    "score": 4.83
+    "score": 4.81
   },
   {
     "id": "dc4dd2a30ce5",
@@ -2462,7 +2559,7 @@
     "published_at": "2026-12-05",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-06",
-    "score": 4.81
+    "score": 4.78
   },
   {
     "id": "b5f6a222eea4",
@@ -2480,7 +2577,7 @@
     "published_at": "2026-12-05",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-06",
-    "score": 4.81
+    "score": 4.78
   },
   {
     "id": "153ccef6295b",
@@ -2499,7 +2596,7 @@
     "published_at": "2026-12-05",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "score": 4.81
+    "score": 4.78
   },
   {
     "id": "4f4a4a646ad8",
@@ -2517,8 +2614,8 @@
     "comments": 3,
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-12",
-    "score": 4.78
+    "last_seen": "2026-12-13",
+    "score": 4.75
   },
   {
     "id": "d19733fe4661",
@@ -2536,7 +2633,7 @@
     "published_at": "2026-12-04",
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-05",
-    "score": 4.78
+    "score": 4.75
   },
   {
     "id": "666b94919849",
@@ -2554,7 +2651,7 @@
     "published_at": "2026-12-03",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-12",
-    "score": 4.75
+    "score": 4.72
   },
   {
     "id": "ee53f65ee3b2",
@@ -2572,7 +2669,7 @@
     "published_at": "2026-12-03",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-04",
-    "score": 4.75
+    "score": 4.72
   },
   {
     "id": "24f61d857439",
@@ -2591,7 +2688,7 @@
     "published_at": "2026-12-03",
     "first_seen": "2026-12-04",
     "last_seen": "2026-12-06",
-    "score": 4.75
+    "score": 4.72
   },
   {
     "id": "dd1fdfd8a37a",
@@ -2609,7 +2706,7 @@
     "published_at": "2026-12-02",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-03",
-    "score": 4.72
+    "score": 4.69
   },
   {
     "id": "753a0a1f2054",
@@ -2627,7 +2724,7 @@
     "published_at": "2026-12-02",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-05",
-    "score": 4.72
+    "score": 4.69
   },
   {
     "id": "9f8da597ceca",
@@ -2645,7 +2742,7 @@
     "published_at": "2026-12-01",
     "first_seen": "2026-12-03",
     "last_seen": "2026-12-09",
-    "score": 4.69
+    "score": 4.67
   },
   {
     "id": "e05c2552b743",
@@ -2665,7 +2762,7 @@
     "published_at": "2026-12-01",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "score": 4.69
+    "score": 4.67
   },
   {
     "id": "da89d67ad4bc",
@@ -2682,8 +2779,8 @@
     "comments": 0,
     "published_at": "2026-11-30",
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-12",
-    "score": 4.67
+    "last_seen": "2026-12-13",
+    "score": 4.64
   },
   {
     "id": "75916a95ebe9",
@@ -2701,7 +2798,7 @@
     "published_at": "2026-11-30",
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
-    "score": 4.67
+    "score": 4.64
   },
   {
     "id": "20381f152f25",
@@ -2726,7 +2823,7 @@
     "published_at": "2026-11-30",
     "first_seen": "2026-11-30",
     "last_seen": "2026-11-30",
-    "score": 4.67
+    "score": 4.64
   },
   {
     "id": "18542bacde8a",
@@ -2744,7 +2841,7 @@
     "published_at": "2026-11-29",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "score": 4.64
+    "score": 4.61
   },
   {
     "id": "baf9997dab30",
@@ -2762,7 +2859,7 @@
     "published_at": "2026-11-28",
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29",
-    "score": 4.61
+    "score": 4.58
   },
   {
     "id": "352c998b6e9e",
@@ -2782,7 +2879,7 @@
     "published_at": "2026-11-27",
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-30",
-    "score": 4.58
+    "score": 4.56
   },
   {
     "id": "2a2d411c8f13",
@@ -2799,8 +2896,8 @@
     "comments": 0,
     "published_at": "2026-11-26",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-12-10",
-    "score": 4.56
+    "last_seen": "2026-12-13",
+    "score": 4.53
   },
   {
     "id": "aac740f0ab90",
@@ -2818,7 +2915,7 @@
     "published_at": "2026-09-12",
     "first_seen": "2026-10-22",
     "last_seen": "2026-11-01",
-    "score": 4.55
+    "score": 4.52
   },
   {
     "id": "e3ce2f0c12a8",
@@ -2836,7 +2933,7 @@
     "published_at": "2026-11-25",
     "first_seen": "2026-11-25",
     "last_seen": "2026-11-26",
-    "score": 4.53
+    "score": 4.5
   },
   {
     "id": "b53915675c2d",
@@ -2854,7 +2951,7 @@
     "published_at": "2026-11-25",
     "first_seen": "2026-11-25",
     "last_seen": "2026-11-26",
-    "score": 4.53
+    "score": 4.5
   },
   {
     "id": "6fef4d2dd0e4",
@@ -2874,8 +2971,8 @@
     "comments": 2,
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-12",
-    "score": 4.52
+    "last_seen": "2026-12-13",
+    "score": 4.49
   },
   {
     "id": "d2d7ae53bddc",
@@ -2893,7 +2990,7 @@
     "published_at": "2026-11-24",
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-11",
-    "score": 4.5
+    "score": 4.47
   },
   {
     "id": "077da77572a6",
@@ -2911,7 +3008,7 @@
     "published_at": "2026-11-23",
     "first_seen": "2026-11-23",
     "last_seen": "2026-12-06",
-    "score": 4.47
+    "score": 4.44
   },
   {
     "id": "082f1bfb8bcf",
@@ -2931,7 +3028,7 @@
     "published_at": "2026-11-23",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-24",
-    "score": 4.47
+    "score": 4.44
   },
   {
     "id": "7c1ae0aee2f6",
@@ -2950,7 +3047,7 @@
     "published_at": "2026-11-23",
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-24",
-    "score": 4.47
+    "score": 4.44
   },
   {
     "id": "3b6126ffce0b",
@@ -2970,7 +3067,7 @@
     "published_at": "2026-11-22",
     "first_seen": "2026-11-23",
     "last_seen": "2026-11-24",
-    "score": 4.44
+    "score": 4.42
   },
   {
     "id": "080edd16b996",
@@ -2989,7 +3086,7 @@
     "published_at": "2026-11-22",
     "first_seen": "2026-11-22",
     "last_seen": "2026-12-10",
-    "score": 4.44
+    "score": 4.42
   },
   {
     "id": "fa91a81eadd7",
@@ -3006,8 +3103,8 @@
     "comments": 0,
     "published_at": "2026-11-21",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-12-06",
-    "score": 4.42
+    "last_seen": "2026-12-13",
+    "score": 4.39
   },
   {
     "id": "ae6d24ea19f4",
@@ -3025,7 +3122,7 @@
     "published_at": "2026-11-21",
     "first_seen": "2026-11-22",
     "last_seen": "2026-11-30",
-    "score": 4.42
+    "score": 4.39
   },
   {
     "id": "2b533dd4ce70",
@@ -3043,7 +3140,7 @@
     "published_at": "2026-11-21",
     "first_seen": "2026-11-22",
     "last_seen": "2026-11-23",
-    "score": 4.42
+    "score": 4.39
   },
   {
     "id": "a2ead9f8db35",
@@ -3057,8 +3154,8 @@
     "comments": 2,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 4.4,
+    "last_seen": "2026-12-13",
+    "score": 4.38,
     "tags": [
       "linux",
       "discussion"
@@ -3083,7 +3180,7 @@
     "published_at": "2026-11-19",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
-    "score": 4.36
+    "score": 4.33
   },
   {
     "id": "d03835c6ecd2",
@@ -3102,7 +3199,7 @@
     "published_at": "2026-11-19",
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-10",
-    "score": 4.36
+    "score": 4.33
   },
   {
     "id": "36f7f58498a7",
@@ -3116,8 +3213,8 @@
     "comments": 2,
     "published_at": "2026-10-10",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 4.35,
+    "last_seen": "2026-12-13",
+    "score": 4.32,
     "tags": [
       "web",
       "windows",
@@ -3144,7 +3241,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-19",
     "last_seen": "2026-12-08",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "dac00debfd40",
@@ -3162,7 +3259,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "fa1d1e4633f5",
@@ -3181,7 +3278,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-18",
     "last_seen": "2026-11-19",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "15932402c0a5",
@@ -3199,7 +3296,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-20",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "7d2562d5ecbe",
@@ -3217,7 +3314,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "5d00da8e823d",
@@ -3236,7 +3333,7 @@
     "published_at": "2026-11-18",
     "first_seen": "2026-11-18",
     "last_seen": "2026-11-19",
-    "score": 4.33
+    "score": 4.31
   },
   {
     "id": "ce69f323d549",
@@ -3254,7 +3351,7 @@
     "published_at": "2026-11-17",
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-18",
-    "score": 4.31
+    "score": 4.28
   },
   {
     "id": "33024787f71d",
@@ -3272,7 +3369,7 @@
     "published_at": "2026-11-17",
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-18",
-    "score": 4.31
+    "score": 4.28
   },
   {
     "id": "9730fdf28d44",
@@ -3290,7 +3387,7 @@
     "published_at": "2026-11-17",
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-18",
-    "score": 4.31
+    "score": 4.28
   },
   {
     "id": "fb634df351c2",
@@ -3308,7 +3405,7 @@
     "published_at": "2026-11-17",
     "first_seen": "2026-11-18",
     "last_seen": "2026-11-19",
-    "score": 4.31
+    "score": 4.28
   },
   {
     "id": "df39a5b80111",
@@ -3327,7 +3424,7 @@
     "published_at": "2026-11-16",
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
-    "score": 4.28
+    "score": 4.25
   },
   {
     "id": "7b0ecb19c1db",
@@ -3345,7 +3442,7 @@
     "published_at": "2026-11-16",
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-17",
-    "score": 4.28
+    "score": 4.25
   },
   {
     "id": "20b6ee90b8df",
@@ -3366,7 +3463,7 @@
     "published_at": "2026-11-15",
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-20",
-    "score": 4.25
+    "score": 4.22
   },
   {
     "id": "49c2f9ef15fa",
@@ -3384,7 +3481,7 @@
     "published_at": "2026-11-15",
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-21",
-    "score": 4.25
+    "score": 4.22
   },
   {
     "id": "f770952e11d3",
@@ -3403,7 +3500,7 @@
     "published_at": "2026-11-14",
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-15",
-    "score": 4.22
+    "score": 4.19
   },
   {
     "id": "a45ba1d115a6",
@@ -3423,7 +3520,7 @@
     "published_at": "2026-11-14",
     "first_seen": "2026-11-15",
     "last_seen": "2026-11-15",
-    "score": 4.22
+    "score": 4.19
   },
   {
     "id": "d14c9e48bc71",
@@ -3441,7 +3538,7 @@
     "published_at": "2026-11-13",
     "first_seen": "2026-11-14",
     "last_seen": "2026-11-14",
-    "score": 4.19
+    "score": 4.17
   },
   {
     "id": "15eb892d2adb",
@@ -3460,7 +3557,7 @@
     "published_at": "2026-11-13",
     "first_seen": "2026-11-13",
     "last_seen": "2026-11-14",
-    "score": 4.19
+    "score": 4.17
   },
   {
     "id": "b92e4b8ad452",
@@ -3481,7 +3578,7 @@
     "published_at": "2026-11-13",
     "first_seen": "2026-11-14",
     "last_seen": "2026-12-09",
-    "score": 4.19
+    "score": 4.17
   },
   {
     "id": "1d63d9301110",
@@ -3500,7 +3597,7 @@
     "published_at": "2026-11-12",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-12",
-    "score": 4.17
+    "score": 4.14
   },
   {
     "id": "74ac5fb2023a",
@@ -3519,7 +3616,7 @@
     "published_at": "2026-11-11",
     "first_seen": "2026-11-11",
     "last_seen": "2026-11-11",
-    "score": 4.14
+    "score": 4.11
   },
   {
     "id": "5e8fdb5253e6",
@@ -3537,7 +3634,7 @@
     "published_at": "2026-11-11",
     "first_seen": "2026-11-12",
     "last_seen": "2026-11-12",
-    "score": 4.14
+    "score": 4.11
   },
   {
     "id": "e6ccb64316ae",
@@ -3554,8 +3651,8 @@
     "comments": 1,
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-12",
-    "score": 4.11
+    "last_seen": "2026-12-13",
+    "score": 4.08
   },
   {
     "id": "6506dd3abc40",
@@ -3575,7 +3672,7 @@
     "published_at": "2026-11-10",
     "first_seen": "2026-11-11",
     "last_seen": "2026-11-11",
-    "score": 4.11
+    "score": 4.08
   },
   {
     "id": "2edaf78dd746",
@@ -3594,7 +3691,7 @@
     "published_at": "2026-11-10",
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-10",
-    "score": 4.11
+    "score": 4.08
   },
   {
     "id": "227f9daa070b",
@@ -3612,27 +3709,7 @@
     "published_at": "2026-11-09",
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-11",
-    "score": 4.08
-  },
-  {
-    "id": "d25318ecde41",
-    "url": "https://github.com/morluto/rea/discussions/3791",
-    "title": "Community resource: Reverse Engineering 101 with REA + Ghidra",
-    "source": "discussion",
-    "category": "Discussion · Show and tell",
-    "description": "Hey everyone! I put together an independent, beginner-friendly manual exploring how REA works with Ghidra, from inspecting a compiled C program to reading assembly, pseudocode, and evidence records. The manual covers: - REA 6.5.0 and Gh…",
-    "tags": [
-      ".net",
-      "decompilation",
-      "discussion"
-    ],
-    "stars": 0,
-    "hn_points": 0,
-    "comments": 1,
-    "published_at": "2026-10-15",
-    "first_seen": "2026-10-15",
-    "last_seen": "2026-12-12",
-    "score": 4.08
+    "score": 4.06
   },
   {
     "id": "16f345e37692",
@@ -3653,7 +3730,7 @@
     "published_at": "2026-11-09",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-10",
-    "score": 4.08
+    "score": 4.06
   },
   {
     "id": "aea2c602a647",
@@ -3672,7 +3749,7 @@
     "published_at": "2026-11-09",
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-10",
-    "score": 4.08
+    "score": 4.06
   },
   {
     "id": "ea18e40e2034",
@@ -3691,7 +3768,27 @@
     "published_at": "2026-11-09",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-10",
-    "score": 4.08
+    "score": 4.06
+  },
+  {
+    "id": "d25318ecde41",
+    "url": "https://github.com/morluto/rea/discussions/3791",
+    "title": "Community resource: Reverse Engineering 101 with REA + Ghidra",
+    "source": "discussion",
+    "category": "Discussion · Show and tell",
+    "description": "Hey everyone! I put together an independent, beginner-friendly manual exploring how REA works with Ghidra, from inspecting a compiled C program to reading assembly, pseudocode, and evidence records. The manual covers: - REA 6.5.0 and Gh…",
+    "tags": [
+      ".net",
+      "decompilation",
+      "discussion"
+    ],
+    "stars": 0,
+    "hn_points": 0,
+    "comments": 1,
+    "published_at": "2026-10-15",
+    "first_seen": "2026-10-15",
+    "last_seen": "2026-12-13",
+    "score": 4.05
   },
   {
     "id": "0192b7aa8b7c",
@@ -3713,8 +3810,8 @@
     "comments": 1,
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-12",
-    "score": 4.08
+    "last_seen": "2026-12-13",
+    "score": 4.05
   },
   {
     "id": "e82bc6c80a3f",
@@ -3732,7 +3829,7 @@
     "published_at": "2026-11-08",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "score": 4.06
+    "score": 4.03
   },
   {
     "id": "bc9c79c9e182",
@@ -3751,7 +3848,7 @@
     "published_at": "2026-11-08",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-11",
-    "score": 4.06
+    "score": 4.03
   },
   {
     "id": "fe777badf983",
@@ -3770,7 +3867,7 @@
     "published_at": "2026-11-08",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-12",
-    "score": 4.06
+    "score": 4.03
   },
   {
     "id": "7fbef0bfb4f5",
@@ -3788,7 +3885,7 @@
     "published_at": "2026-11-08",
     "first_seen": "2026-11-09",
     "last_seen": "2026-11-09",
-    "score": 4.06
+    "score": 4.03
   },
   {
     "id": "1e6be5662a95",
@@ -3806,7 +3903,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-14",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "38a11427a92e",
@@ -3826,7 +3923,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-09",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "ed3dfa5bb945",
@@ -3845,7 +3942,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-24",
     "last_seen": "2026-11-25",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "e912a2630bb9",
@@ -3863,7 +3960,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-09",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "50bfd7e07d1e",
@@ -3881,7 +3978,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-08",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "bf84289b5513",
@@ -3900,7 +3997,7 @@
     "published_at": "2026-11-07",
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-16",
-    "score": 4.03
+    "score": 4.0
   },
   {
     "id": "155d93d14d7d",
@@ -3921,7 +4018,7 @@
     "published_at": "2026-11-06",
     "first_seen": "2026-11-06",
     "last_seen": "2026-11-11",
-    "score": 4.0
+    "score": 3.97
   },
   {
     "id": "b7a98899fb93",
@@ -3939,7 +4036,7 @@
     "published_at": "2026-11-06",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "score": 4.0
+    "score": 3.97
   },
   {
     "id": "f63cca12a116",
@@ -3958,7 +4055,7 @@
     "published_at": "2026-11-06",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-08",
-    "score": 4.0
+    "score": 3.97
   },
   {
     "id": "01f627c9fd70",
@@ -3972,8 +4069,8 @@
     "comments": 1,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 4.0,
+    "last_seen": "2026-12-13",
+    "score": 3.97,
     "tags": [
       "windows",
       "discussion"
@@ -3995,7 +4092,7 @@
     "published_at": "2026-11-06",
     "first_seen": "2026-11-06",
     "last_seen": "2026-11-15",
-    "score": 4.0
+    "score": 3.97
   },
   {
     "id": "c9fb30b40190",
@@ -4013,7 +4110,7 @@
     "published_at": "2026-11-05",
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-06",
-    "score": 3.97
+    "score": 3.94
   },
   {
     "id": "ead749edee4c",
@@ -4032,7 +4129,7 @@
     "published_at": "2026-11-05",
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-08",
-    "score": 3.97
+    "score": 3.94
   },
   {
     "id": "8810654dcf15",
@@ -4050,7 +4147,7 @@
     "published_at": "2026-11-05",
     "first_seen": "2026-11-20",
     "last_seen": "2026-11-26",
-    "score": 3.97
+    "score": 3.94
   },
   {
     "id": "78266f1fb750",
@@ -4069,7 +4166,7 @@
     "published_at": "2026-11-04",
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-05",
-    "score": 3.94
+    "score": 3.92
   },
   {
     "id": "b7cb82ac13f6",
@@ -4087,7 +4184,7 @@
     "published_at": "2026-11-04",
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-06",
-    "score": 3.94
+    "score": 3.92
   },
   {
     "id": "30ccef12ed1b",
@@ -4107,7 +4204,7 @@
     "published_at": "2026-11-03",
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-04",
-    "score": 3.92
+    "score": 3.89
   },
   {
     "id": "c9ab7706a002",
@@ -4126,7 +4223,7 @@
     "published_at": "2026-11-03",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-05",
-    "score": 3.92
+    "score": 3.89
   },
   {
     "id": "9be7b965e2ec",
@@ -4145,7 +4242,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-03",
-    "score": 3.89
+    "score": 3.86
   },
   {
     "id": "0df518170547",
@@ -4163,7 +4260,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-03",
-    "score": 3.89
+    "score": 3.86
   },
   {
     "id": "4bcc17e3428d",
@@ -4181,7 +4278,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-03",
-    "score": 3.89
+    "score": 3.86
   },
   {
     "id": "77b0ca06ea3b",
@@ -4200,7 +4297,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-03",
-    "score": 3.89
+    "score": 3.86
   },
   {
     "id": "3c5188156e20",
@@ -4219,7 +4316,7 @@
     "published_at": "2026-11-02",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-18",
-    "score": 3.89
+    "score": 3.86
   },
   {
     "id": "4e24e816315e",
@@ -4237,7 +4334,7 @@
     "published_at": "2026-11-01",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01",
-    "score": 3.86
+    "score": 3.83
   },
   {
     "id": "49e0035b41b0",
@@ -4256,7 +4353,7 @@
     "published_at": "2026-11-01",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-05",
-    "score": 3.86
+    "score": 3.83
   },
   {
     "id": "06cd85c0c1e4",
@@ -4277,7 +4374,7 @@
     "published_at": "2026-11-01",
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-02",
-    "score": 3.86
+    "score": 3.83
   },
   {
     "id": "5bdf03be73b8",
@@ -4295,7 +4392,7 @@
     "published_at": "2026-10-31",
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-02",
-    "score": 3.83
+    "score": 3.81
   },
   {
     "id": "65a69256b71a",
@@ -4313,7 +4410,7 @@
     "published_at": "2026-10-31",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01",
-    "score": 3.83
+    "score": 3.81
   },
   {
     "id": "a5a677a2790e",
@@ -4335,7 +4432,7 @@
     "published_at": "2026-10-31",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01",
-    "score": 3.83
+    "score": 3.81
   },
   {
     "id": "251e32b01668",
@@ -4353,7 +4450,7 @@
     "published_at": "2026-10-31",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-02",
-    "score": 3.83
+    "score": 3.81
   },
   {
     "id": "d9ec1a9d32b9",
@@ -4371,7 +4468,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "4dfa068fa12a",
@@ -4392,7 +4489,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "fe77b04a468e",
@@ -4410,7 +4507,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-27",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "560678e278b8",
@@ -4430,7 +4527,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "af925abc3a45",
@@ -4448,7 +4545,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "ffd92b4c3c0f",
@@ -4468,7 +4565,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-30",
     "last_seen": "2026-11-02",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "c5567e229449",
@@ -4487,7 +4584,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-03",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "d78c76dda950",
@@ -4505,7 +4602,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-02",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "a2542a3cbb52",
@@ -4523,7 +4620,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-11-29",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "9bf5d0f0707b",
@@ -4541,7 +4638,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "314b8e4183e3",
@@ -4559,7 +4656,7 @@
     "published_at": "2026-10-30",
     "first_seen": "2026-10-31",
     "last_seen": "2026-10-31",
-    "score": 3.81
+    "score": 3.78
   },
   {
     "id": "3b647dd4a041",
@@ -4580,7 +4677,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-29",
     "last_seen": "2026-11-08",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "107ac041d37b",
@@ -4598,7 +4695,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-30",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "cd9b53964fd3",
@@ -4606,7 +4703,7 @@
     "title": "HarunaTyan/dsh-rea-dispatcher",
     "source": "github",
     "category": "GitHub · binary-analysis, deepseek-harness, dsh-plugin",
-    "description": "Exposes the 200+ REA (rea-agents) MCP tools to DeepSeek Harness three calls at a time: rea_tools → rea_help → rea_call. Requires rea-agents and Ghidra 12.1.x installed separately.",
+    "description": "Folds REA's 285 reverse-engineering MCP tools (Ghidra / Hopper / IDA backends) into three calls for DeepSeek Harness: rea_tools → rea_help → rea_call. Requires rea-agents 7.1 with Ghidra 12.2 and JDK 25 installed separately. MIT.",
     "tags": [
       "decompilation",
       "binary-analysis",
@@ -4617,8 +4714,8 @@
     "comments": 0,
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
-    "last_seen": "2026-11-02",
-    "score": 3.78
+    "last_seen": "2026-12-13",
+    "score": 3.75
   },
   {
     "id": "a43120d0b529",
@@ -4638,7 +4735,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-31",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "1747b89f98c8",
@@ -4656,7 +4753,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-30",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "663e60ea1ba3",
@@ -4675,7 +4772,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-30",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "493876277689",
@@ -4693,7 +4790,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-10-30",
     "last_seen": "2026-10-30",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "5a375e788c5a",
@@ -4711,7 +4808,7 @@
     "published_at": "2026-10-29",
     "first_seen": "2026-11-21",
     "last_seen": "2026-11-30",
-    "score": 3.78
+    "score": 3.75
   },
   {
     "id": "0a1a2440f43b",
@@ -4729,7 +4826,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-29",
     "last_seen": "2026-11-01",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "67fcbe36bf83",
@@ -4750,7 +4847,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "4c82647c0750",
@@ -4768,7 +4865,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "e9e32c0a6354",
@@ -4786,7 +4883,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-29",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "257955c1d55b",
@@ -4804,7 +4901,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
     "last_seen": "2026-11-05",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "de6610f7c7d0",
@@ -4822,7 +4919,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "756858739aec",
@@ -4840,7 +4937,7 @@
     "published_at": "2026-10-28",
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-29",
-    "score": 3.75
+    "score": 3.72
   },
   {
     "id": "58b78578d12c",
@@ -4862,7 +4959,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-28",
     "last_seen": "2026-11-26",
-    "score": 3.72
+    "score": 3.69
   },
   {
     "id": "e21fee28397a",
@@ -4880,7 +4977,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-30",
-    "score": 3.72
+    "score": 3.69
   },
   {
     "id": "6392980f8f6b",
@@ -4898,7 +4995,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 3.72
+    "score": 3.69
   },
   {
     "id": "74bc3018278b",
@@ -4916,7 +5013,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-28",
     "last_seen": "2026-10-28",
-    "score": 3.72
+    "score": 3.69
   },
   {
     "id": "8bffd4afadf9",
@@ -4936,7 +5033,7 @@
     "published_at": "2026-10-27",
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-27",
-    "score": 3.72
+    "score": 3.69
   },
   {
     "id": "10b4f447f975",
@@ -4954,7 +5051,7 @@
     "published_at": "2026-10-26",
     "first_seen": "2026-10-27",
     "last_seen": "2026-12-09",
-    "score": 3.69
+    "score": 3.67
   },
   {
     "id": "2b652f876ef3",
@@ -4972,7 +5069,7 @@
     "published_at": "2026-10-26",
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-27",
-    "score": 3.69
+    "score": 3.67
   },
   {
     "id": "fc42f78064ce",
@@ -4992,7 +5089,7 @@
     "published_at": "2026-10-26",
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-27",
-    "score": 3.69
+    "score": 3.67
   },
   {
     "id": "ea582f0f53ae",
@@ -5012,7 +5109,7 @@
     "published_at": "2026-10-26",
     "first_seen": "2026-10-27",
     "last_seen": "2026-10-27",
-    "score": 3.69
+    "score": 3.67
   },
   {
     "id": "43efe1e932e7",
@@ -5033,7 +5130,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "272531eb6791",
@@ -5053,7 +5150,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "6658827b817f",
@@ -5071,7 +5168,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "1de930f5b05a",
@@ -5090,7 +5187,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-11-03",
     "last_seen": "2026-11-14",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "cc55ae8afbc3",
@@ -5108,7 +5205,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "f474af0a970e",
@@ -5126,7 +5223,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-27",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "11aae353bed8",
@@ -5144,7 +5241,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "ae0d7e551799",
@@ -5162,7 +5259,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "a73b19c02565",
@@ -5180,7 +5277,7 @@
     "published_at": "2026-10-25",
     "first_seen": "2026-10-26",
     "last_seen": "2026-10-26",
-    "score": 3.67
+    "score": 3.64
   },
   {
     "id": "2811c015d470",
@@ -5198,7 +5295,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-29",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "31ef0705511e",
@@ -5216,7 +5313,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "c02b09495c05",
@@ -5234,7 +5331,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "4c507c939a47",
@@ -5253,7 +5350,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-25",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "35d5a219b2b9",
@@ -5271,7 +5368,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "36e70ec1d5ac",
@@ -5289,7 +5386,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-24",
     "last_seen": "2026-11-09",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "df4542c3e51f",
@@ -5307,7 +5404,7 @@
     "published_at": "2026-10-24",
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
-    "score": 3.64
+    "score": 3.61
   },
   {
     "id": "531279960f61",
@@ -5325,7 +5422,7 @@
     "published_at": "2026-10-23",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-28",
-    "score": 3.61
+    "score": 3.58
   },
   {
     "id": "be7b192b4140",
@@ -5344,7 +5441,7 @@
     "published_at": "2026-10-23",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24",
-    "score": 3.61
+    "score": 3.58
   },
   {
     "id": "827bdbc89471",
@@ -5362,7 +5459,7 @@
     "published_at": "2026-10-23",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24",
-    "score": 3.61
+    "score": 3.58
   },
   {
     "id": "4372d2456b1c",
@@ -5380,7 +5477,7 @@
     "published_at": "2026-10-23",
     "first_seen": "2026-10-24",
     "last_seen": "2026-10-24",
-    "score": 3.61
+    "score": 3.58
   },
   {
     "id": "0139952cacd5",
@@ -5401,7 +5498,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-23",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "f39aca26d58d",
@@ -5419,7 +5516,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-29",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "b34a8cd290e4",
@@ -5437,7 +5534,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-23",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "2395434e0ecd",
@@ -5455,7 +5552,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-23",
     "last_seen": "2026-10-27",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "ad90a74a0a5a",
@@ -5475,26 +5572,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-23",
     "last_seen": "2026-10-23",
-    "score": 3.58
-  },
-  {
-    "id": "381c48e820d5",
-    "url": "https://news.ycombinator.com/item?id=48901763",
-    "title": "Show HN: A MCP for Agents to reverse engineer binary code",
-    "source": "hackernews",
-    "category": "Hacker News",
-    "description": "HN discussion: https://github.com/morluto/rea",
-    "stars": 0,
-    "hn_points": 3,
-    "comments": 0,
-    "published_at": "2026-07-14",
-    "first_seen": "2026-10-12",
-    "last_seen": "2026-12-12",
-    "score": 3.58,
-    "tags": [
-      "binary-analysis",
-      "discussion"
-    ]
+    "score": 3.56
   },
   {
     "id": "21c5b8df6526",
@@ -5513,7 +5591,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-23",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "65a3bcd0abe6",
@@ -5532,7 +5610,7 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22",
-    "score": 3.58
+    "score": 3.56
   },
   {
     "id": "bafcc7420ed8",
@@ -5550,7 +5628,26 @@
     "published_at": "2026-10-22",
     "first_seen": "2026-11-01",
     "last_seen": "2026-11-01",
-    "score": 3.58
+    "score": 3.56
+  },
+  {
+    "id": "381c48e820d5",
+    "url": "https://news.ycombinator.com/item?id=48901763",
+    "title": "Show HN: A MCP for Agents to reverse engineer binary code",
+    "source": "hackernews",
+    "category": "Hacker News",
+    "description": "HN discussion: https://github.com/morluto/rea",
+    "stars": 0,
+    "hn_points": 3,
+    "comments": 0,
+    "published_at": "2026-07-14",
+    "first_seen": "2026-10-12",
+    "last_seen": "2026-12-13",
+    "score": 3.55,
+    "tags": [
+      "binary-analysis",
+      "discussion"
+    ]
   },
   {
     "id": "646e3d013c03",
@@ -5568,7 +5665,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-31",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "b197d3880480",
@@ -5586,7 +5683,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "2ce6a657333c",
@@ -5605,7 +5702,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-21",
     "last_seen": "2026-11-04",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "1b62a0e0d8e6",
@@ -5623,7 +5720,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "ab99a5db0834",
@@ -5642,7 +5739,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "470189e9f886",
@@ -5660,7 +5757,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "46ef6f7b903c",
@@ -5679,7 +5776,7 @@
     "published_at": "2026-10-21",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-25",
-    "score": 3.56
+    "score": 3.53
   },
   {
     "id": "5c360d320da2",
@@ -5697,7 +5794,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "e05e98129790",
@@ -5715,7 +5812,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "ebbe23fdc419",
@@ -5735,7 +5832,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-29",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "d8e6e3c3df51",
@@ -5755,7 +5852,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "21ff85ef8351",
@@ -5775,7 +5872,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-11-29",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "4287d01e7355",
@@ -5793,7 +5890,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "8e22c3fa8e40",
@@ -5811,7 +5908,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "bd84e302724a",
@@ -5829,7 +5926,7 @@
     "published_at": "2026-10-20",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
-    "score": 3.53
+    "score": 3.5
   },
   {
     "id": "36d98b1f75c4",
@@ -5847,8 +5944,8 @@
     "comments": 0,
     "published_at": "2026-10-19",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-12-12",
-    "score": 3.5
+    "last_seen": "2026-12-13",
+    "score": 3.47
   },
   {
     "id": "69302c2bced8",
@@ -5866,7 +5963,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "11eba74f21eb",
@@ -5884,7 +5981,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "fd2b05eb9aa3",
@@ -5902,7 +5999,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "5e375539a1fe",
@@ -5920,7 +6017,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-19",
     "last_seen": "2026-12-08",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "cdaf8dc58e56",
@@ -5937,8 +6034,8 @@
     "comments": 0,
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
-    "last_seen": "2026-12-12",
-    "score": 3.5
+    "last_seen": "2026-12-13",
+    "score": 3.47
   },
   {
     "id": "dba539427ed5",
@@ -5956,7 +6053,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "48d149f9b020",
@@ -5975,7 +6072,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "3f83135f1eda",
@@ -5994,7 +6091,7 @@
     "published_at": "2026-10-19",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
-    "score": 3.5
+    "score": 3.47
   },
   {
     "id": "5e7647fe7b4a",
@@ -6013,7 +6110,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "2edac9480f02",
@@ -6031,7 +6128,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "cb2f824f5ceb",
@@ -6052,7 +6149,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "86455a12199d",
@@ -6070,7 +6167,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-19",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "26fae797e209",
@@ -6088,7 +6185,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "8b7272273238",
@@ -6106,7 +6203,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "57f5f6e14f78",
@@ -6124,7 +6221,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-11-06",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "5f615eee8ea6",
@@ -6142,7 +6239,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "24ca19a403f3",
@@ -6160,7 +6257,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "43888872272c",
@@ -6178,7 +6275,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "7dc01958242f",
@@ -6197,7 +6294,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-18",
     "last_seen": "2026-11-29",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "c7f54a62baa1",
@@ -6215,7 +6312,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "8cad60757159",
@@ -6235,7 +6332,7 @@
     "published_at": "2026-10-18",
     "first_seen": "2026-10-19",
     "last_seen": "2026-10-19",
-    "score": 3.47
+    "score": 3.44
   },
   {
     "id": "c549730b2fe1",
@@ -6255,7 +6352,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "a3ba1f1bee4c",
@@ -6273,7 +6370,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "d6de680e817f",
@@ -6292,7 +6389,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "07a53bc987f4",
@@ -6311,7 +6408,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-21",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "e60a69363c35",
@@ -6330,8 +6427,8 @@
     "comments": 0,
     "published_at": "2026-10-17",
     "first_seen": "2026-10-18",
-    "last_seen": "2026-12-12",
-    "score": 3.44
+    "last_seen": "2026-12-13",
+    "score": 3.42
   },
   {
     "id": "6a6cbdcb2263",
@@ -6350,7 +6447,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "e86cffac7659",
@@ -6369,7 +6466,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "6b25cfd62a7c",
@@ -6387,7 +6484,7 @@
     "published_at": "2026-10-17",
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-18",
-    "score": 3.44
+    "score": 3.42
   },
   {
     "id": "57b32b5b6227",
@@ -6407,7 +6504,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "183b081f665b",
@@ -6425,7 +6522,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-20",
     "last_seen": "2026-12-05",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "0a2712ed1d76",
@@ -6443,7 +6540,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "6fae20f0fd19",
@@ -6461,7 +6558,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "624f08407f3c",
@@ -6480,7 +6577,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-17",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "d9a7da6dadac",
@@ -6498,7 +6595,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "6ee92a8e421d",
@@ -6516,7 +6613,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-17",
     "last_seen": "2026-10-17",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "44c630cc64c8",
@@ -6534,7 +6631,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-22",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "68bc1b94eb13",
@@ -6552,7 +6649,7 @@
     "published_at": "2026-10-16",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.42
+    "score": 3.39
   },
   {
     "id": "84a4a8798453",
@@ -6570,7 +6667,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "c1192aff5f0b",
@@ -6588,7 +6685,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-17",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "11164c56e906",
@@ -6606,7 +6703,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-12-05",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "b02b8f77eb09",
@@ -6624,7 +6721,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "2624c5f73638",
@@ -6642,7 +6739,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "ed648dd30ed6",
@@ -6659,8 +6756,8 @@
     "comments": 0,
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-12",
-    "score": 3.39
+    "last_seen": "2026-12-13",
+    "score": 3.36
   },
   {
     "id": "dc9c69f9ef70",
@@ -6678,7 +6775,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "d72fa55f1581",
@@ -6696,7 +6793,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "8ed51ceb0bbd",
@@ -6715,7 +6812,7 @@
     "published_at": "2026-10-15",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-16",
-    "score": 3.39
+    "score": 3.36
   },
   {
     "id": "1ceb6940d83a",
@@ -6735,7 +6832,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "36ce44da03b7",
@@ -6753,7 +6850,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-16",
     "last_seen": "2026-10-17",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "611f867b327b",
@@ -6771,7 +6868,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-15",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "2cf5ed77c14e",
@@ -6789,7 +6886,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-17",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "0053bdcee9db",
@@ -6807,7 +6904,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "ae81e098eb8d",
@@ -6825,7 +6922,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "cf19cb6ab11d",
@@ -6844,7 +6941,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "2069a48f0266",
@@ -6865,7 +6962,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "71e5e565482c",
@@ -6886,7 +6983,7 @@
     "published_at": "2026-10-14",
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-16",
-    "score": 3.36
+    "score": 3.33
   },
   {
     "id": "b03df9b972fb",
@@ -6903,8 +7000,8 @@
     "comments": 0,
     "published_at": "2026-10-14",
     "first_seen": "2026-10-15",
-    "last_seen": "2026-12-12",
-    "score": 3.36
+    "last_seen": "2026-12-13",
+    "score": 3.33
   },
   {
     "id": "0e0899e60592",
@@ -6923,7 +7020,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "bd1d2e084eb2",
@@ -6943,7 +7040,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-12-10",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "178f21a6893c",
@@ -6961,7 +7058,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "fdba095a7526",
@@ -6982,7 +7079,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-19",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "b32618058cf7",
@@ -7000,7 +7097,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "b0b6bfc5763e",
@@ -7018,7 +7115,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "2ddb42f501cd",
@@ -7036,7 +7133,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "d298ceac6988",
@@ -7055,7 +7152,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "23a4ac84e0a1",
@@ -7077,7 +7174,7 @@
     "published_at": "2026-10-13",
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-14",
-    "score": 3.33
+    "score": 3.31
   },
   {
     "id": "15fb135c1254",
@@ -7095,8 +7192,8 @@
     "comments": 0,
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-12",
-    "score": 3.31
+    "last_seen": "2026-12-13",
+    "score": 3.28
   },
   {
     "id": "341722f23838",
@@ -7114,7 +7211,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.31
+    "score": 3.28
   },
   {
     "id": "b4818f0c1513",
@@ -7137,7 +7234,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.31
+    "score": 3.28
   },
   {
     "id": "120a78ce821b",
@@ -7156,7 +7253,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-14",
-    "score": 3.31
+    "score": 3.28
   },
   {
     "id": "96a74c7cc6d1",
@@ -7174,7 +7271,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.31
+    "score": 3.28
   },
   {
     "id": "b6e1f1a5accd",
@@ -7194,7 +7291,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-13",
     "last_seen": "2026-10-13",
-    "score": 3.31
+    "score": 3.28
   },
   {
     "id": "ca9728cdcb9b",
@@ -7209,7 +7306,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-13",
-    "score": 3.31,
+    "score": 3.28,
     "tags": [
       "binary-analysis",
       "community"
@@ -7228,7 +7325,7 @@
     "published_at": "2026-10-12",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-13",
-    "score": 3.31,
+    "score": 3.28,
     "tags": [
       "community"
     ]
@@ -7246,7 +7343,7 @@
     "published_at": "2026-10-11",
     "first_seen": "2026-10-12",
     "last_seen": "2026-10-12",
-    "score": 3.28,
+    "score": 3.25,
     "tags": [
       "dos",
       "reconstruction",
