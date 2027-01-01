@@ -5,7 +5,7 @@
 </p>
 
 [![Auto-updated daily](https://img.shields.io/badge/auto--updated-daily-brightgreen)](https://github.com/sqwu/rea-gems/actions/workflows/update.yml)
-[![Cases](https://img.shields.io/badge/cases-456-blue)](data/cases.json)
+[![Cases](https://img.shields.io/badge/cases-457-blue)](data/cases.json)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 **A curated, auto-updated gallery of excellent reverse-engineering cases built with [REA](https://github.com/morluto/rea).**
@@ -21,7 +21,7 @@ and discussions, collected automatically from across the web.
   <img src="assets/og-cover.svg" width="640" alt="REA Gems — cover banner" />
 </p>
 
-> **456 cases** collected · **100 added in the last 30 days** · last refresh: **2026-12-31 (UTC)**
+> **457 cases** collected · **98 added in the last 30 days** · last refresh: **2027-01-01 (UTC)**
 
 <details>
 <summary><strong>Disclaimer</strong></summary>
@@ -66,19 +66,19 @@ Open-source repos, rebuilds and reimplementations made with REA.
 
 | Case | Source | Tags | Highlights | First seen |
 |------|--------|------|------------|------------|
-| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | GitHub project | `community` | ★ 5,645 | 2026-10-17 |
-| [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | GitHub project | `reconstruction` `community` | ★ 1,531 | 2026-10-18 |
+| [aicodeking/leanrea](https://github.com/aicodeking/leanrea) | GitHub project | `community` | ★ 5,650 | 2026-10-17 |
+| [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) | GitHub project | `reconstruction` `community` | ★ 1,540 | 2026-10-18 |
 | [binkljinokef/rea](https://github.com/binkljinokef/rea) | GitHub project | `android` `native` `windows` `linux` `macos` | ★ 502 | 2026-12-22 |
 | [maluramichael/awesome-reverse-engineer-anything](https://github.com/maluramichael/awesome-reverse-engineer-anything) | GitHub project | `community` | ★ 527 | 2026-11-02 |
 | [Fanqi89/dsh-rea](https://github.com/Fanqi89/dsh-rea) | GitHub project | `community` | ★ 319 | 2026-10-13 |
-| [smartworldarafath/REA_Skill](https://github.com/smartworldarafath/REA_Skill) | GitHub project | `community` | ★ 170 | 2026-10-27 |
+| [smartworldarafath/REA_Skill](https://github.com/smartworldarafath/REA_Skill) | GitHub project | `community` | ★ 176 | 2026-10-27 |
 | [Speedrunlab/reverse-engineer-anything-self-learning-loop](https://github.com/Speedrunlab/reverse-engineer-anything-self-learning-loop) | GitHub project | `native` `reconstruction` `community` | ★ 164 | 2026-10-23 |
 | [ShadowSwaps/REA-Reconstruction-Companion](https://github.com/ShadowSwaps/REA-Reconstruction-Companion) | GitHub project | `reconstruction` `community` | ★ 156 | 2026-10-15 |
-| [augenthere/Rea-Android](https://github.com/augenthere/Rea-Android) | GitHub project | `android` `decompilation` `community` | ★ 85 | 2026-12-14 |
-| [inematds/rea-engenharia-reversa](https://github.com/inematds/rea-engenharia-reversa) | GitHub project | `decompilation` `community` | ★ 131 | 2026-10-12 |
+| [augenthere/Rea-Android](https://github.com/augenthere/Rea-Android) | GitHub project | `android` `decompilation` `community` | ★ 90 | 2026-12-14 |
+| [inematds/rea-engenharia-reversa](https://github.com/inematds/rea-engenharia-reversa) | GitHub project | `decompilation` `community` | ★ 133 | 2026-10-12 |
 | [ringozzt/rea-research](https://github.com/ringozzt/rea-research) | GitHub project | `community` | ★ 111 | 2026-10-12 |
 | [czcdr/dsh-plugin-rea](https://github.com/czcdr/dsh-plugin-rea) | GitHub project | `android` `electron` `decompilation` `binary-analysis` `community` | ★ 104 | 2026-10-12 |
-| [awesomerea/awesome-rea](https://github.com/awesomerea/awesome-rea) | GitHub project | `community` | ★ 57 | 2026-10-16 |
+| [awesomerea/awesome-rea](https://github.com/awesomerea/awesome-rea) | GitHub project | `community` | ★ 59 | 2026-10-16 |
 | [dav1dngy/era-agent](https://github.com/dav1dngy/era-agent) | GitHub project | `community` | ★ 56 | 2026-10-14 |
 | [Qwinty/rea-car](https://github.com/Qwinty/rea-car) | GitHub project | `web` `community` | ★ 27 | 2026-12-29 |
 | [laaielichter/Reverseport](https://github.com/laaielichter/Reverseport) | GitHub project | `web` `reconstruction` `binary-analysis` `community` | ★ 55 | 2026-10-19 |
@@ -94,13 +94,13 @@ Open-source repos, rebuilds and reimplementations made with REA.
 | [isneoz1/revelix](https://github.com/isneoz1/revelix) | GitHub project | `android` `native` `web` `.net` `ios` | ★ 15 | 2026-11-27 |
 | [Fractal-Tess/rea-flake](https://github.com/Fractal-Tess/rea-flake) | GitHub project | `community` | ★ 10 | 2026-10-19 |
 | [PandaBoby/dsh-rea](https://github.com/PandaBoby/dsh-rea) | GitHub project | `community` | ★ 9 | 2026-10-19 |
+| [HyChamp/rea-manager](https://github.com/HyChamp/rea-manager) | GitHub project | `windows` `community` | ★ 6 | 2026-11-24 |
 | [psyb0t/docker-reverse-engineer-anything](https://github.com/psyb0t/docker-reverse-engineer-anything) | GitHub project | `android` `decompilation` `community` | ★ 8 | 2026-10-19 |
 | [HusX99/vibe-slayer](https://github.com/HusX99/vibe-slayer) | GitHub project | `web` `feature-tracing` `decompilation` `security-audit` `community` | ★ 5 | 2026-11-27 |
 | [voidvenom/oh-my-rea](https://github.com/voidvenom/oh-my-rea) | GitHub project | `android` `community` | ★ 5 | 2026-11-16 |
 | [CodeMody/dsh-rea](https://github.com/CodeMody/dsh-rea) | GitHub project | `community` | ★ 5 | 2026-11-12 |
 | [pablodiazjorge/rea-lab](https://github.com/pablodiazjorge/rea-lab) | GitHub project | `windows` `decompilation` `binary-analysis` `community` | ★ 7 | 2026-10-12 |
 | [reverse-engineer-anything/REA-Github](https://github.com/reverse-engineer-anything/REA-Github) | GitHub project | `native` `windows` `decompilation` `community` | ★ 6 | 2026-10-20 |
-| [HyChamp/rea-manager](https://github.com/HyChamp/rea-manager) | GitHub project | `windows` `community` | ★ 4 | 2026-11-24 |
 | [dagoSte/rea-safe-agents](https://github.com/dagoSte/rea-safe-agents) | GitHub project | `windows` `linux` `macos` `security-audit` `community` | ★ 6 | 2026-10-19 |
 | [Thegreatprabh/Argus](https://github.com/Thegreatprabh/Argus) | GitHub project | `reconstruction` `community` | ★ 6 | 2026-10-18 |
 | [xingxue-ux/dsh-reverse-mode](https://github.com/xingxue-ux/dsh-reverse-mode) | GitHub project | `native` `community` | ★ 6 | 2026-10-13 |
@@ -127,7 +127,7 @@ Open-source repos, rebuilds and reimplementations made with REA.
 | [67rb/reverse-engineer-anything-beta-improved](https://github.com/67rb/reverse-engineer-anything-beta-improved) | GitHub project | `electron` `web` `macos` `community` | ★ 2 | 2026-10-26 |
 | [johnathanwbranson-commits/ReverseForge](https://github.com/johnathanwbranson-commits/ReverseForge) | GitHub project | `windows` `binary-analysis` `community` | ★ 1 | 2026-12-01 |
 
-*… 358 more in [data/cases.json]](data/cases.json).*
+*… 359 more in [data/cases.json]](data/cases.json).*
 
 
 ### Posts & discussions
